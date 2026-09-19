@@ -1,166 +1,223 @@
-# Hi, I'm Jonathan Gladwin Prabakar 👋
+# Jonathan Gladwin Prabakar
 
-### Full-Stack Developer • AI/ML Engineer • Undergraduate Researcher
+### Software Engineer • Full-Stack Developer • AI/ML Researcher
 
-I'm a Computer Science student at the University of Texas at San Antonio Honors College, building full-stack systems that connect Java Spring Boot, ReactJS, Generative AI, LLMs, and Agentic AI with real-world product and research problems.
+Computer Science student at the **University of Texas at San Antonio Honors College** building full-stack products, AI systems, and data-driven applications.
 
-My work spans predictive analytics SaaS, cloud-native research workflows, healthcare AI, enterprise IT development, and business research. I enjoy owning the full development lifecycle—from backend architecture and AI pipelines to frontend interfaces and deployment.
+My work spans **Java/Spring Boot backends, React/Next.js applications, Retrieval-Augmented Generation, agentic AI, enterprise development, and applied machine learning**. I enjoy working across the full development lifecycle — backend architecture, data modeling, AI pipelines, APIs, frontend interfaces, and deployment.
 
-- 🎓 **Computer Science student at UTSA — Honors College**
-- 📊 **3.93 GPA | Dean's List | Accelerated standing**
-- 🤖 Focused on **Full-Stack Development, Gen AI, LLMs, and Agentic AI**
-- 🔬 Undergraduate researcher at the **Texas Advanced Computing Center**
-- 💼 **ServiceNow Intern** at UTSA Bold Careers
-- 📈 **IT Research Assistant** at the SBDC National Information Clearinghouse
-- 🚀 Interested in **AI/ML Engineering, Cloud Architecture, and Full-Stack SaaS**
+Currently interested in **Software Engineering, AI/ML Engineering, Backend Engineering, and Full-Stack internships**.
 
 ---
 
-## 🛠️ Technical Stack
+## About Me
 
-### Languages & Full-Stack Frameworks
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![ReactJS](https://img.shields.io/badge/ReactJS-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Spring Boot](https://img.shields.io/badge/Java_Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-
-### AI, ML & Data
-
-![Generative AI](https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge)
-![LLMs](https://img.shields.io/badge/LLMs-000000?style=for-the-badge)
-![Agentic AI](https://img.shields.io/badge/Agentic_AI-6A5ACD?style=for-the-badge)
-![Predictive Analytics](https://img.shields.io/badge/Predictive_Analytics-007ACC?style=for-the-badge)
-![RAG](https://img.shields.io/badge/RAG-8A2BE2?style=for-the-badge)
-
-### Cloud & Infrastructure
-
-![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Tapis](https://img.shields.io/badge/Tapis-Cloud_Workflows-1F6FEB?style=for-the-badge)
-![HPC](https://img.shields.io/badge/HPC-Research_Infrastructure-333333?style=for-the-badge)
-
-### Tools & Platforms
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![ServiceNow](https://img.shields.io/badge/ServiceNow-81B5A1?style=for-the-badge&logo=servicenow&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+- 🎓 **B.S. Computer Science**, University of Texas at San Antonio
+- 📊 **3.77 GPA** • Honors College • Dean's List
+- 🔬 **Undergraduate Student Fellow**, CARE AI Laboratory
+- 📈 **IT Research Assistant**, SBDC National Information Clearinghouse
+- 💼 Former **Application Developer Intern**, UTSA Bold Careers
+- 🏆 Hackathon builder with projects including **GrowFi** and **PeppaPrice**
+- 🧠 Interested in **Full-Stack Systems, Agentic AI, RAG, ML, and Cloud Infrastructure**
+- ✍️ I also write about software, SaaS, AI, and technology
 
 ---
 
-## 💼 Experience — Highlights
+## Tech Stack
 
-### ServiceNow Intern — UTSA Bold Careers
+### Languages
 
-**Application Developer Track**
+`Java` `Python` `JavaScript` `TypeScript` `SQL`
 
-- Develop full-stack applications using the ServiceNow platform
-- Configure enterprise workflows, applications, and platform functionality
-- Build practical experience in enterprise IT and application development
-- Prepare for ServiceNow Certified Application Developer credentials
+### Backend & Full-Stack
 
-### IT Research Assistant — SBDC National Information Clearinghouse
+`Spring Boot` `Flask` `Express.js` `REST APIs` `Next.js` `React`
 
-**September 2026 – Present**
+### AI / ML
+
+`RAG` `LLMs` `Llama` `Gemini API` `Scikit-learn` `Pandas` `Agentic AI`
+
+### Data & Infrastructure
+
+`PostgreSQL` `MongoDB` `Supabase` `Docker` `Azure`
+
+### Developer Tools
+
+`Git` `GitHub` `Linux` `ServiceNow` `Streamlit` `Tailwind CSS`
+
+---
+
+## Featured Work
+
+### 🐷 PeppaPrice — HackRice 16
+
+**Hackathon project built at Rice University's HackRice 16.**
+
+Built around intelligent pricing and marketplace automation, exploring how software agents can reduce friction in online buying and selling.
+
+`AI` `Automation` `Full-Stack` `Hackathon`
+
+> Repository and technical breakdown coming soon.
+
+---
+
+### ⛪ Shepherd
+
+**Full-stack pastoral intelligence platform used across 5+ churches.**
+
+Built a centralized platform that integrates with the **Planning Center API** to help churches work with organizational and member data through more intelligent workflows.
+
+**Stack:**  
+`Java` `Spring Boot` `Next.js` `PostgreSQL` `Supabase` `REST APIs`
+
+---
+
+### 💰 GrowFi
+
+**HackRice Finance & Entrepreneurship Track Winner**
+
+Gamified financial-literacy platform designed to make financial education more accessible and engaging.
+
+Features include:
+
+- Gemini-powered financial tutoring
+- Financial goal tracking
+- XP, streaks, badges, and progression
+- Microcredit scoring from **0–100**
+- MongoDB user profiles tracking **15+ financial and engagement attributes**
+
+**Stack:**  
+`React` `TypeScript` `Node.js` `Express.js` `MongoDB` `Gemini API`
+
+---
+
+### 🏎️ Throttle
+
+Machine-learning application that predicts the probability of Formula 1 drivers finishing in the top 10.
+
+Built an end-to-end pipeline covering:
+
+`Historical Data → Feature Engineering → ML Model → Flask API → React UI`
+
+Implemented:
+
+- Pandas-based preprocessing
+- **4 engineered performance features**
+- Logistic regression classification
+- Flask REST API
+- React visualization dashboard
+
+**Stack:**  
+`Python` `Pandas` `Scikit-learn` `Flask` `React`
+
+---
+
+### 🩺 PatientRAG
+
+Research project exploring **Retrieval-Augmented Generation for clinical information systems**.
+
+Developing AI workflows that combine Llama-based generation with ICD-10 clinical data to produce structured diagnostic queries.
+
+**Stack:**  
+`Python` `RAG` `Llama` `Streamlit` `LLMs`
+
+---
+
+## Experience
+
+### IT Research Assistant
+**SBDC National Information Clearinghouse**  
+*September 2026 – Present*
 
 - Conduct industry, competitor, market, demographic, GIS, and site-selection research
-- Evaluate market feasibility, customer areas, competitors, and retail opportunities
-- Manage multiple research requests accurately while meeting deadlines
-- Translate research findings into practical insights for small-business decision-making
-
-### Undergraduate Researcher — Texas Advanced Computing Center
-
-**Project: PatientRAG**
-
-- Develop containerized, cloud-native research workflows on Tapis
-- Work with Agentic AI, Generative AI, and LLM-based systems
-- Use Docker and Azure-oriented infrastructure for scalable research workflows
-- Explore AI applications in healthcare, high-performance computing, and data analysis
+- Analyze financial and market data across multiple industries
+- Evaluate market feasibility and expansion opportunities
+- Translate complex datasets into decision-ready business research
 
 ---
 
-## 🚀 Featured Projects
+### Undergraduate Student Fellow
+**CARE AI Laboratory**
 
-### Shepherd
-
-Predictive analytics SaaS designed to help organizations understand and reduce employee attrition.
-
-**Technologies:** Python, Generative AI, LLMs, Streamlit, Predictive Analytics
-
-### PatientRAG
-
-A research workflow applying Retrieval-Augmented Generation and Agentic AI to healthcare data within scalable cloud and high-performance computing environments.
-
-**Technologies:** Azure, Tapis, Docker, Agentic AI, LLMs
-
-### Full-Stack AI Applications
-
-Building scalable applications that combine Java Spring Boot backends, ReactJS frontends, and intelligent AI workflows.
-
-**Technologies:** Java, Spring Boot, ReactJS, Python, REST APIs, Gen AI, LLMs
+- Develop Retrieval-Augmented Generation systems using Llama models and clinical datasets
+- Build interactive Streamlit applications around AI research workflows
+- Explore practical applications of responsible AI and machine learning
 
 ---
 
-## ✍️ Writing
+### Application Developer Intern
+**UTSA Bold Careers**
 
-I write about software development, SaaS, AI, and the systems behind modern technology.
-
-- [Visit my Substack](https://jonathanp567538.substack.com/)
-- [Read: The Real SaaS](https://jonathanp567538.substack.com/p/the-real-saas)
-
----
-
-## 🎓 Education & Certifications
-
-- **University of Texas at San Antonio**
-  - Bachelor of Science in Computer Science
-  - Honors College
-  - 3.93 GPA
-  - Dean's List
-  - Accelerated academic standing
-
-- **IT Specialist — Java**
-  - Certiport Certification
+- Developed enterprise applications using ServiceNow
+- Automated approval and business workflows using JavaScript
+- Worked with enterprise application development and platform configuration
 
 ---
 
-## 🎵 Beyond Code
+### Software Engineering Intern
+**Student-Athlete.co**
 
-I believe the best engineers are multi-dimensional thinkers.
-
-- 🎹 Multi-instrumentalist: piano, guitar, drums, and vocalist
-- 🎤 Perform live every Sunday leading worship
-- 🎛️ Music producer creating original beats and full tracks
-- 🧠 Interested in the intersection of technology, creativity, and community
-
-Building an Agentic AI pipeline, a SaaS product, or a song takes the same discipline:
-
-> Iterate. Ship. Care about the craft.
+- Built full-stack scheduling functionality using Flask and SQLAlchemy
+- Designed relational database structures
+- Developed availability tracking and automated reminder services
 
 ---
 
-## 📬 Let's Connect
+## Certifications
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jonathangladwinprabakar/)
-
-[![Substack](https://img.shields.io/badge/Substack-Follow-FF6719?style=for-the-badge&logo=substack&logoColor=white)](https://jonathanp567538.substack.com/)
-
-[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jonathanprabakar@gmail.com)
-
-I'm actively seeking high-impact opportunities in:
-
-- AI/ML Engineering
-- Cloud Architecture
-- Full-Stack SaaS Development
-- Agentic AI Research
-- Healthcare AI
-- High-Performance Computing
+- **IT Specialist — Java**, Certiport
+- **GitHub Foundations**
+- **Scientific Computing with Python**, freeCodeCamp
 
 ---
 
-<p align="center">
-  Last updated: September 2026
-</p>
+## Writing
+
+I write about software engineering, SaaS, AI, and the systems behind modern technology.
+
+- **Substack:** https://jonathanp567538.substack.com/
+- **The Real SaaS:** https://jonathanp567538.substack.com/p/the-real-saas
+
+---
+
+## Currently Exploring
+
+```text
+Full-Stack Systems
+├── Java / Spring Boot
+├── React / Next.js
+├── PostgreSQL
+└── REST APIs
+
+Applied AI
+├── RAG
+├── LLMs
+├── Agentic Systems
+└── Evaluation
+
+Machine Learning
+├── Data Pipelines
+├── Feature Engineering
+├── Classification
+└── Model Evaluation
+```
+
+---
+
+## Connect
+
+**LinkedIn:**  
+https://www.linkedin.com/in/jonathangladwinprabakar/
+
+**Devpost:**  
+https://devpost.com/jrbros123
+
+**Substack:**  
+https://jonathanp567538.substack.com/
+
+**Email:**  
+jonathanprabakar@gmail.com
+
+---
+
+> I like building systems where **software engineering, AI, and real-world problems intersect**.
