@@ -14,8 +14,7 @@ Open to **Summer 2027 internships** in software engineering, AI/ML, data enginee
 
 | Project | Engineering highlights |
 | --- | --- |
-| **[AgentBench](https://github.com/jonathan-prabakar/Agentbench)** — AI agent evaluation | Local-first evaluation workbench with a 12-case synthetic benchmark for tool use, grounding, multi-step tasks, and guardrails. Includes trace inspection, persistent results, an Ollama adapter, a REST API, and automated regression checks. **Python · FastAPI · SQLite · Docker · GitHub Actions** |
-| **[Cruze Journey](https://github.com/jonathan-prabakar/cruzejourney)** — Intelligent logistics | Fuel-aware route planning and simulated vehicle telemetry, with validated refueling detours and optional Gemma 4 assistance. The repository documents 440 passing tests in its final integration. **Next.js · TypeScript · MapLibre · OSRM** · [Live demo](https://cruzejourney.vercel.app/) |
+| **[AgentBench](https://github.com/jonathan-prabakar/Agentbench)** — AI agent evaluation | Local-first evaluation workbench with a 12-case synthetic benchmark for tool use, grounding, multi-step tasks, and guardrails. Includes trace inspection, persistent results, an Ollama adapter, a REST API, and automated regression checks. **Python · FastAPI · SQLite · Docker · GitHub Actions** 
 | **[A05 Care Manager Agent](https://github.com/jonathan-prabakar/a05_agent)** — Healthcare AI | Prototype for prioritizing patient queues and generating care-manager briefings, with modular ranking, context retrieval, and unit tests. **Python · Streamlit · SQLite** |
 | **[IntelliTunes](https://github.com/jonathan-prabakar/applied-ai-system-project)** — Applied AI systems | Explainable recommendation system with a bounded plan–act–check–fix loop, diversity constraints, tool-call traces, a test harness, and a REST API. **Python · FastAPI · pytest** |
 
