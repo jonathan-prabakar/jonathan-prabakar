@@ -4,7 +4,7 @@
 
 I build software at the intersection of backend engineering, applied AI, and data-intensive systems. My current research focuses on clinical retrieval-augmented generation and reproducible computational genomics.
 
-**B.S. Computer Science · Expected May 2028 · 3.77 GPA · Honors College · Dean's List**
+**B.S. Computer Science · Expected Spring 2028 · 3.77 GPA · Honors College · Dean's List**
 
 [Portfolio](https://jonathanprabakar.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/jonathangladwinprabakar/) · [Devpost](https://devpost.com/jrbros123) · [Email](mailto:jonathanprabakar@gmail.com)
 
